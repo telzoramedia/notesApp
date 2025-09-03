@@ -1,0 +1,110 @@
+:root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --primary: #1f2937;
+    --accent: #10b981;
+    --danger: #ef4444;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+  }
+  
+  .app {
+    width: 100%;
+    max-width: 600px;
+  }
+  
+  .title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: var(--primary);
+  }
+  
+  .note-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .note-input textarea {
+    flex: 1;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+  }
+  
+  .note-input button {
+    padding: 10px 20px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .note-input button:hover {
+    background: #059669;
+  }
+  
+  .notes-list {
+    display: grid;
+    gap: 15px;
+  }
+  
+  .note {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .note p {
+    margin: 0;
+    color: var(--primary);
+    flex: 1;
+  }
+  
+  .note button {
+    margin-left: 10px;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+  }
+  
+  .note .delete {
+    background: var(--danger);
+    color: white;
+  }
+  .note .delete:hover {
+    background: #b91c1c;
+  }
+  
+  .note .edit {
+    background: var(--accent);
+    color: white;
+  }
+  .note .edit:hover {
+    background: #059669;
+  }
+  
